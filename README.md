@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="100%" src="banner-marina.jpg" alt="Marina y ciudad de noche" />
+</div>
+
 <br>
 <p align="center">
   <img src="https://raw.githubusercontent.com/SebaCalvino/SebaCalvino/output/github-snake.svg?v=4" alt="snake" />
