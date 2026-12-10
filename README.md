@@ -1,3 +1,3 @@
 <div align="center">
-  <img width="100%" src="banner-pinterest-1098174690399559820.jpg" alt="Life goes on, with or without whoever and whatever." />
+  <img width="100%" src="banner-pinterest-610026712022569878.jpg" alt="But we don&#39;t always get what we want, do we?" />
 </div>
