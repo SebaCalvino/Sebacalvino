@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="banner-marina.jpg" alt="Marina y ciudad de noche" />
+  <img width="100%" src="banner-ciudad-nocturna.jpg" alt="Ciudad de noche en blanco y negro" />
 </div>
 
 <div align="center">
