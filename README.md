@@ -1,3 +1,3 @@
 <div align="center">
-  <img width="100%" src="banner-for-the-night-is-dark.svg" alt="For the night is dark and full of terrors" />
+  <img width="100%" src="banner-pinterest-610026712022569878.jpg" alt="But we don&#39;t always get what we want, do we?" />
 </div>
