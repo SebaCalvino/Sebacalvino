@@ -15,7 +15,7 @@ Mis contribuciones públicas incluyen el [rediseño del dashboard y la revisión
 
 ## Otros proyectos
 
-- **[ESCAPE-C137](https://github.com/Arkhram-Organization/ESCAPE-C137)** — escape room narrativo fan-made con nueve salas, puzles y minijuegos. C#, ASP.NET Core MVC y JavaScript. [Presentación](https://arkhram-organization.github.io/ESCAPE-C137/).
+- **[ESCAPE-C137](https://github.com/Arkhram-Organization/ESCAPE-C137)** — escape room narrativo fan-made con nueve salas, puzles y minijuegos. C#, ASP.NET Core MVC y JavaScript..
 - **[Cadalado.com](https://github.com/SebaCalvino/Cadalado.com)** — juegos multijugador para navegador y salas para compartir con amigos. [Jugá sin instalar nada](https://cadalado.com/).
 - **[Maven Intelligence Nexus](https://github.com/SebaCalvino/Maven-Intelligence-Nexus)** — lanzador de espacios de trabajo local, adaptable y controlable por voz.
 
