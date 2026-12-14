@@ -1,11 +1,6 @@
 <div align="center">
   <img width="100%" src="banner-marina.jpg" alt="Marina y ciudad de noche" />
-  <h1>SebaCalvino</h1>
-  <p>Desarrollo productos web, automatización e IA aplicada. También construyo juegos y experiencias interactivas.</p>
-  <p><a href="https://github.com/Manuel-Gartenkrot-Casal/AfterDrive_Intelligence">AfterDrive Intelligence</a> · <a href="https://github.com/Arkhram-Organization/ESCAPE-C137">ESCAPE-C137</a> · <a href="https://cadalado.com/">Cadalado</a></p>
 </div>
-
-## Proyecto profesional destacado
 
 ### [AfterDrive Intelligence](https://github.com/Manuel-Gartenkrot-Casal/AfterDrive_Intelligence) · AfterDrive by Alephee
 
