@@ -1,6 +1,4 @@
-<div align="center">
-  <img width="100%" src="banner-marina.jpg" alt="Marina y ciudad de noche" />
-</div>
+
 
 ### [AfterDrive Intelligence](https://github.com/Manuel-Gartenkrot-Casal/AfterDrive_Intelligence) · AfterDrive by Alephee
 
