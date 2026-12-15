@@ -14,4 +14,3 @@ Mis contribuciones públicas incluyen el [rediseño del dashboard y la revisión
 
 Si te interesa alguno de estos proyectos, podés seguir mi perfil para ver las próximas mejoras o dejar una estrella en el repositorio que te sirva.
 
-<sub>EN: I contribute to AfterDrive Intelligence, a B2B AI-assisted editorial system for the automotive aftermarket. I also build browser games and open developer tools. Explore the public projects and PRs above.</sub>
