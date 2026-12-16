@@ -12,5 +12,5 @@ Mis contribuciones públicas incluyen el [rediseño del dashboard y la revisión
 - **[Cadalado.com](https://github.com/SebaCalvino/Cadalado.com)** — juegos multijugador para navegador y salas para compartir con amigos. [Jugá sin instalar nada](https://cadalado.com/).
 - **[Maven Intelligence Nexus](https://github.com/SebaCalvino/Maven-Intelligence-Nexus)** — lanzador de espacios de trabajo local, adaptable y controlable por voz.
 
-Si te interesa alguno de estos proyectos, podés seguir mi perfil para ver las próximas mejoras o dejar una estrella en el repositorio que te sirva.
+
 
