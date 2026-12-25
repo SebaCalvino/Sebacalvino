@@ -1,5 +1,4 @@
 
-
 ### [AfterDrive Intelligence](https://github.com/Manuel-Gartenkrot-Casal/AfterDrive_Intelligence) · AfterDrive by Alephee
 
 Colaboré en un sistema editorial B2B para el [blog de AfterDrive](https://afterdrive.alephee.com/es/blog), enfocado en autopartes y posventa automotriz. El flujo reúne noticias del sector, filtra y redacta con IA, genera versiones en portugués, español e inglés y permite revisar las notas antes de enviarlas a HubSpot como **borradores**.
